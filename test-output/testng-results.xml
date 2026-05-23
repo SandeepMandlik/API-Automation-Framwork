@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-11T19:44:50 IST" name="Default suite" finished-at="2026-05-11T19:45:04 IST" duration-ms="13251">
+    <groups>
+    </groups>
+    <test started-at="2026-05-11T19:44:50 IST" name="Default test" finished-at="2026-05-11T19:45:04 IST" duration-ms="13251">
+      <class name="API_TestCase.UserModuleTestCases">
+        <test-method is-config="true" signature="initTestCase()[pri:0, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:44:50 IST" name="initTestCase" finished-at="2026-05-11T19:44:51 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initTestCase -->
+        <test-method signature="test_userCreation()[pri:1, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:44:51 IST" name="test_userCreation" finished-at="2026-05-11T19:44:55 IST" duration-ms="4587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_userCreation -->
+        <test-method signature="test_getUser()[pri:2, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:44:55 IST" name="test_getUser" finished-at="2026-05-11T19:44:56 IST" duration-ms="1170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_getUser -->
+        <test-method signature="test_getUser_SchemaValidation()[pri:3, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:44:56 IST" name="test_getUser_SchemaValidation" finished-at="2026-05-11T19:44:58 IST" duration-ms="1442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_getUser_SchemaValidation -->
+        <test-method signature="test_updateUser()[pri:4, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:44:58 IST" name="test_updateUser" finished-at="2026-05-11T19:44:59 IST" duration-ms="1149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_updateUser -->
+        <test-method signature="test_updateUser_ResponseTimeValidation()[pri:5, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:44:59 IST" name="test_updateUser_ResponseTimeValidation" finished-at="2026-05-11T19:45:00 IST" duration-ms="1262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_updateUser_ResponseTimeValidation -->
+        <test-method signature="test_getUpdatedUser()[pri:6, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:45:00 IST" name="test_getUpdatedUser" finished-at="2026-05-11T19:45:01 IST" duration-ms="1058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_getUpdatedUser -->
+        <test-method signature="test_deleteUser()[pri:7, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:45:01 IST" name="test_deleteUser" finished-at="2026-05-11T19:45:02 IST" duration-ms="1197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_deleteUser -->
+        <test-method is-config="true" signature="cleanUpTestCase()[pri:0, instance:API_TestCase.UserModuleTestCases@44c03695]" started-at="2026-05-11T19:45:02 IST" name="cleanUpTestCase" finished-at="2026-05-11T19:45:04 IST" duration-ms="1045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanUpTestCase -->
+      </class> <!-- API_TestCase.UserModuleTestCases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
